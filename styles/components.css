@@ -1,0 +1,391 @@
+/* Header Component */
+.header {
+    background-color: var(--color-primary);
+    width: 100%;
+    border-bottom: var(--border-width-thick) solid var(--color-primary-dark);
+}
+
+.header__nav {
+    width: 100%;
+}
+
+.header__container {
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    padding: var(--spacing-md) var(--container-padding-mobile);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.header__logo {
+    color: var(--color-white);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-large);
+    text-decoration: none;
+}
+
+.header__logo:hover {
+    text-decoration: underline;
+}
+
+.header__logo:focus {
+    outline: var(--focus-outline-width) solid var(--color-white);
+    outline-offset: var(--focus-outline-offset);
+}
+
+.header__menu {
+    display: flex;
+    gap: var(--spacing-lg);
+    align-items: center;
+}
+
+.header__menu-link {
+    color: var(--color-white);
+    font-weight: var(--font-weight-bold);
+    text-decoration: none;
+    padding: var(--spacing-sm) var(--spacing-md);
+    display: block;
+}
+
+.header__menu-link:hover {
+    text-decoration: underline;
+    background-color: var(--color-primary-light);
+    border-radius: var(--border-radius);
+}
+
+.header__menu-link:focus {
+    outline: var(--focus-outline-width) solid var(--color-white);
+    outline-offset: var(--focus-outline-offset);
+}
+
+.header__accessibility-btn {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    font-weight: var(--font-weight-bold);
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--border-radius);
+    font-size: var(--font-size-base);
+}
+
+.header__accessibility-btn:hover {
+    background-color: var(--color-secondary-dark);
+}
+
+.header__accessibility-btn:focus {
+    outline: var(--focus-outline-width) solid var(--color-white);
+    outline-offset: var(--focus-outline-offset);
+}
+
+/* Info Banner Component */
+.info-banner {
+    background-color: #1976D2;
+    color: var(--color-white);
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+    border-radius: var(--border-radius);
+}
+
+.info-banner__text {
+    margin: 0;
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+}
+
+/* Page Title */
+.page-title {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-text);
+}
+
+@media (min-width: 768px) {
+    .page-title {
+        font-size: 28px;
+    }
+}
+
+@media (min-width: 1440px) {
+    .page-title {
+        font-size: 32px;
+    }
+}
+
+/* Match Info Component */
+.match-info {
+    margin-bottom: var(--spacing-xxl);
+}
+
+.match-info__title {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-md);
+    color: var(--color-text);
+}
+
+.match-info__box {
+    background-color: var(--color-info-box);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.match-info__date,
+.match-info__teams,
+.match-info__details,
+.match-info__autodescription,
+.match-info__accessibility {
+    margin: 0;
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    color: var(--color-text);
+}
+
+.match-info__label {
+    font-weight: var(--font-weight-bold);
+}
+
+.match-info__value {
+    font-weight: var(--font-weight-normal);
+}
+
+.match-info__teams {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.match-info__team {
+    font-weight: var(--font-weight-bold);
+}
+
+.match-info__vs {
+    font-weight: var(--font-weight-normal);
+    text-transform: lowercase;
+}
+
+.match-info__details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.match-info__venue,
+.match-info__seats,
+.match-info__type {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .match-info__details {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: var(--spacing-md);
+        align-items: center;
+    }
+}
+
+/* Reservation Form Component */
+.reservation-form {
+    margin-bottom: var(--spacing-xxl);
+}
+
+.reservation-form__title {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-text);
+}
+
+.reservation-form__container {
+    background-color: var(--color-form-box);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-lg);
+}
+
+.reservation-form__instructions {
+    margin-bottom: var(--spacing-lg);
+}
+
+.reservation-form__instruction-text {
+    margin-bottom: var(--spacing-sm);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    color: var(--color-text);
+}
+
+.reservation-form__form {
+    width: 100%;
+}
+
+.reservation-form__fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.reservation-form__legend {
+    font-size: var(--font-size-large);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-lg);
+    padding: 0;
+    color: var(--color-text);
+}
+
+/* Form Field Component */
+.form-field {
+    margin-bottom: var(--spacing-lg);
+}
+
+.form-field__label {
+    display: block;
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-sm);
+    font-size: var(--font-size-base);
+    color: var(--color-text);
+}
+
+.form-field__required {
+    color: var(--color-error);
+    font-weight: var(--font-weight-bold);
+    margin-left: var(--spacing-xs);
+}
+
+.form-field__input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    position: relative;
+}
+
+.form-field__input {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-field__voice-btn {
+    background-color: transparent;
+    border: var(--border-width) solid var(--color-border-light);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-sm);
+    min-width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-white);
+    color: var(--color-text);
+    flex-shrink: 0;
+}
+
+.form-field__voice-btn:hover {
+    background-color: var(--color-secondary-light);
+    border-color: var(--color-secondary);
+}
+
+.form-field__voice-btn:focus {
+    outline: var(--focus-outline-width) solid var(--color-focus-outline);
+    outline-offset: var(--focus-outline-offset);
+    border-color: var(--color-focus);
+}
+
+.form-field__voice-icon {
+    font-size: var(--font-size-large);
+    line-height: 1;
+}
+
+.form-field__error {
+    display: block;
+    color: var(--color-error);
+    font-size: var(--font-size-small);
+    margin-top: var(--spacing-xs);
+    min-height: 20px;
+}
+
+.reservation-form__submit {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-base);
+    padding: var(--spacing-md) var(--spacing-xl);
+    border-radius: var(--border-radius);
+    margin-top: var(--spacing-lg);
+    width: 100%;
+}
+
+.reservation-form__submit:hover {
+    background-color: var(--color-secondary-dark);
+}
+
+.reservation-form__submit:focus {
+    outline: var(--focus-outline-width) solid var(--color-white);
+    outline-offset: var(--focus-outline-offset);
+}
+
+@media (min-width: 768px) {
+    .reservation-form__submit {
+        width: auto;
+        min-width: 200px;
+    }
+}
+
+/* Footer Component */
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: var(--spacing-lg) var(--container-padding-mobile);
+    text-align: center;
+    margin-top: auto;
+}
+
+.footer__text {
+    margin: 0;
+    font-size: var(--font-size-small);
+}
+
+/* Responsive Adjustments */
+@media (min-width: 768px) {
+    .header__container {
+        padding: var(--spacing-md) var(--container-padding-tablet);
+        flex-wrap: nowrap;
+    }
+
+    .reservation-form__container {
+        padding: var(--spacing-xl);
+    }
+
+    .match-info__box {
+        padding: var(--spacing-xl);
+    }
+
+    .footer {
+        padding: var(--spacing-lg) var(--container-padding-tablet);
+    }
+}
+
+@media (min-width: 1440px) {
+    .header__container {
+        padding: var(--spacing-lg) var(--container-padding-desktop);
+    }
+
+    .reservation-form__container {
+        padding: var(--spacing-xxl);
+    }
+
+    .match-info__box {
+        padding: var(--spacing-xxl);
+    }
+
+    .footer {
+        padding: var(--spacing-xl) var(--container-padding-desktop);
+    }
+}
+

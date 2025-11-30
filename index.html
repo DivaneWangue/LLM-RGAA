@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulaire de réservation pour l'achat de billets - Match FRANCE VS CAMEROUN">
+    <title>Achat de billets - Match FRANCE VS CAMEROUN | BasketAccess</title>
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+    <!-- Lien d'évitement -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="header__nav" aria-label="Navigation principale">
+            <div class="header__container">
+                <a href="#" class="header__logo" aria-label="BasketAccess - Retour à l'accueil">BASKETACCESS</a>
+                <ul class="header__menu" role="list">
+                    <li class="header__menu-item">
+                        <a href="#" class="header__menu-link">ACCUEIL</a>
+                    </li>
+                    <li class="header__menu-item">
+                        <a href="#" class="header__menu-link">BILLETERIE</a>
+                    </li>
+                </ul>
+                <button type="button" class="header__accessibility-btn" aria-label="Ouvrir les options d'accessibilité">
+                    ACCESSIBILITE
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main">
+        <!-- Information Banner -->
+        <div class="info-banner" role="region" aria-label="Information sur l'accessibilité">
+            <p class="info-banner__text">
+                Information: ce site est entièrement disponible avec lecteur d'écran et navigation clavier.
+            </p>
+        </div>
+
+        <!-- Page Title -->
+        <h1 class="page-title">Achat de billets-Match FRANCE VS CAMEROUN</h1>
+
+        <!-- Match Information Section -->
+        <section class="match-info" aria-labelledby="match-info-title">
+            <h2 id="match-info-title" class="match-info__title">Informations du match</h2>
+            <div class="match-info__box">
+                <p class="match-info__date">
+                    <span class="match-info__label">Date:</span>
+                    <span class="match-info__value">Samedi 15 mars 2025 à 20h00</span>
+                </p>
+                <p class="match-info__teams">
+                    <span class="match-info__team match-info__team--france">France</span>
+                    <span class="match-info__vs" aria-label="contre">vs</span>
+                    <span class="match-info__team match-info__team--cameroon">Cameroun</span>
+                </p>
+                <div class="match-info__details">
+                    <p class="match-info__venue">AccordArena, Paris Bercy</p>
+                    <p class="match-info__seats">
+                        <span class="match-info__label">Places disponibles:</span>
+                        <span class="match-info__value">847</span>
+                    </p>
+                    <p class="match-info__type">Match amical international</p>
+                </div>
+                <p class="match-info__autodescription">
+                    <span class="match-info__label">Autodescription:</span>
+                    <span class="match-info__value">Disponible (canal audio dédié)</span>
+                </p>
+                <p class="match-info__accessibility">
+                    <span class="match-info__label">Accessibilité:</span>
+                    <span class="match-info__value">Zone PMR avec accompagnement gratuit</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- Reservation Form Section -->
+        <section class="reservation-form" aria-labelledby="reservation-form-title">
+            <h2 id="reservation-form-title" class="reservation-form__title">Formulaire de réservation</h2>
+            
+            <div class="reservation-form__container">
+                <div class="reservation-form__instructions">
+                    <p class="reservation-form__instruction-text">
+                        Tous les champs marqués d'un astérix(*) sont obligatoires.
+                    </p>
+                    <p class="reservation-form__instruction-text">
+                        Utiliser la touche Tab pour naviguer entre les champs
+                    </p>
+                </div>
+
+                <form class="reservation-form__form" action="#" method="post" novalidate>
+                    <fieldset class="reservation-form__fieldset">
+                        <legend class="reservation-form__legend">Vos informations personnelles</legend>
+                        
+                        <div class="form-field">
+                            <label for="lastname" class="form-field__label">
+                                Nom<span class="form-field__required" aria-label="champ obligatoire">*</span>
+                            </label>
+                            <div class="form-field__input-wrapper">
+                                <input 
+                                    type="text" 
+                                    id="lastname" 
+                                    name="lastname" 
+                                    class="form-field__input" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="lastname-error"
+                                >
+                                <button 
+                                    type="button" 
+                                    class="form-field__voice-btn" 
+                                    aria-label="Saisie vocale pour le champ Nom"
+                                    title="Saisie vocale"
+                                >
+                                    <span class="form-field__voice-icon" aria-hidden="true">🎤</span>
+                                </button>
+                            </div>
+                            <span id="lastname-error" class="form-field__error" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="firstname" class="form-field__label">
+                                Prénom<span class="form-field__required" aria-label="champ obligatoire">*</span>
+                            </label>
+                            <div class="form-field__input-wrapper">
+                                <input 
+                                    type="text" 
+                                    id="firstname" 
+                                    name="firstname" 
+                                    class="form-field__input" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="firstname-error"
+                                >
+                                <button 
+                                    type="button" 
+                                    class="form-field__voice-btn" 
+                                    aria-label="Saisie vocale pour le champ Prénom"
+                                    title="Saisie vocale"
+                                >
+                                    <span class="form-field__voice-icon" aria-hidden="true">🎤</span>
+                                </button>
+                            </div>
+                            <span id="firstname-error" class="form-field__error" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email" class="form-field__label">
+                                Email<span class="form-field__required" aria-label="champ obligatoire">*</span>
+                            </label>
+                            <div class="form-field__input-wrapper">
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    class="form-field__input" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="email-error"
+                                    autocomplete="email"
+                                >
+                                <button 
+                                    type="button" 
+                                    class="form-field__voice-btn" 
+                                    aria-label="Saisie vocale pour le champ Email"
+                                    title="Saisie vocale"
+                                >
+                                    <span class="form-field__voice-icon" aria-hidden="true">🎤</span>
+                                </button>
+                            </div>
+                            <span id="email-error" class="form-field__error" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="phone" class="form-field__label">
+                                Téléphone<span class="form-field__required" aria-label="champ obligatoire">*</span>
+                            </label>
+                            <div class="form-field__input-wrapper">
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    class="form-field__input" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="phone-error"
+                                    autocomplete="tel"
+                                >
+                                <button 
+                                    type="button" 
+                                    class="form-field__voice-btn" 
+                                    aria-label="Saisie vocale pour le champ Téléphone"
+                                    title="Saisie vocale"
+                                >
+                                    <span class="form-field__voice-icon" aria-hidden="true">🎤</span>
+                                </button>
+                            </div>
+                            <span id="phone-error" class="form-field__error" role="alert" aria-live="polite"></span>
+                        </div>
+
+                        <button type="submit" class="reservation-form__submit">
+                            Valider la réservation
+                        </button>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p class="footer__text">&copy; 2025 BasketAccess. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
+
